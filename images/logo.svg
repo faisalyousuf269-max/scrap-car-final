@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <defs>
+    <linearGradient id="ring-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e63946"/>
+      <stop offset="100%" stop-color="#ff6b6b"/>
+    </linearGradient>
+    <linearGradient id="arrow-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e63946"/>
+      <stop offset="100%" stop-color="#ff6b6b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer ring -->
+  <circle cx="200" cy="200" r="175" stroke="url(#ring-grad)" stroke-width="4" fill="none"/>
+  <circle cx="200" cy="200" r="165" stroke="#1a1a2e" stroke-width="1" fill="none" opacity="0.12"/>
+
+  <!-- Decorative dots on ring -->
+  <circle cx="200" cy="25" r="4" fill="#e63946" opacity="0.5"/>
+  <circle cx="200" cy="375" r="4" fill="#e63946" opacity="0.5"/>
+  <circle cx="25" cy="200" r="4" fill="#e63946" opacity="0.5"/>
+  <circle cx="375" cy="200" r="4" fill="#e63946" opacity="0.5"/>
+
+  <!-- Recycling arrow 1 (top-right) -->
+  <g transform="translate(200, 200) rotate(-120)">
+    <path d="M 0 -95 Q 30 -95 45 -70 L 35 -65 Q 25 -80 0 -80 Z" fill="url(#arrow-grad)" opacity="0.85"/>
+    <path d="M 45 -70 L 50 -90 L 55 -65 Z" fill="url(#arrow-grad)" opacity="0.85"/>
+  </g>
+
+  <!-- Recycling arrow 2 (bottom-left) -->
+  <g transform="translate(200, 200) rotate(0)">
+    <path d="M 0 -95 Q 30 -95 45 -70 L 35 -65 Q 25 -80 0 -80 Z" fill="url(#arrow-grad)" opacity="0.85"/>
+    <path d="M 45 -70 L 50 -90 L 55 -65 Z" fill="url(#arrow-grad)" opacity="0.85"/>
+  </g>
+
+  <!-- Recycling arrow 3 (bottom-right) -->
+  <g transform="translate(200, 200) rotate(120)">
+    <path d="M 0 -95 Q 30 -95 45 -70 L 35 -65 Q 25 -80 0 -80 Z" fill="url(#arrow-grad)" opacity="0.85"/>
+    <path d="M 45 -70 L 50 -90 L 55 -65 Z" fill="url(#arrow-grad)" opacity="0.85"/>
+  </g>
+
+  <!-- Car silhouette -->
+  <g transform="translate(200, 245)">
+    <!-- Car body -->
+    <path d="M -75 15 L -75 -5 Q -75 -20 -60 -20 L -35 -20 L -15 -50 Q -5 -65 10 -65 L 40 -65 Q 55 -65 60 -50 L 65 -20 L 75 -20 Q 85 -20 85 -5 L 85 15 Z"
+          fill="#1a1a2e" opacity="0.85"/>
+    <!-- Car roof highlight -->
+    <path d="M -10 -50 Q 0 -60 12 -60 L 38 -60 Q 50 -60 55 -48 L 58 -20 L -20 -20 Z"
+          fill="#1a1a2e" opacity="0.12"/>
+    <!-- Window divider -->
+    <line x1="20" y1="-20" x2="20" y2="-58" stroke="#ffffff" stroke-width="2" opacity="0.3"/>
+    <!-- Headlight -->
+    <rect x="78" y="-15" width="7" height="10" rx="2" fill="#e63946" opacity="0.7"/>
+    <!-- Taillight -->
+    <rect x="-80" y="-15" width="7" height="10" rx="2" fill="#e63946" opacity="0.5"/>
+    <!-- Wheel left -->
+    <circle cx="-45" cy="18" r="14" fill="#1a1a2e" opacity="0.9"/>
+    <circle cx="-45" cy="18" r="7" fill="#ffffff" opacity="0.25"/>
+    <!-- Wheel right -->
+    <circle cx="55" cy="18" r="14" fill="#1a1a2e" opacity="0.9"/>
+    <circle cx="55" cy="18" r="7" fill="#ffffff" opacity="0.25"/>
+    <!-- Under-glow accent -->
+    <rect x="-75" y="15" width="160" height="3" rx="1.5" fill="#e63946" opacity="0.25"/>
+  </g>
+
+  <!-- Company name -->
+  <text x="200" y="430" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="700" fill="#1a1a2e" letter-spacing="3">Recyclage Auto Sophia</text>
+
+  <!-- Tagline -->
+  <text x="200" y="460" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1a1a2e" opacity="0.5" letter-spacing="4">SERVICE DE RECYCLAGE AUTOMOBILE</text>
+
+  <!-- Separator line -->
+  <line x1="100" y1="468" x2="300" y2="468" stroke="url(#ring-grad)" stroke-width="1" opacity="0.35"/>
+</svg>
